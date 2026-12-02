@@ -146,7 +146,7 @@ function App() {
           </div>
         </section>
       </main>
-      <footer className="footer content-width"><a className="wordmark" href="#top">H<span>.</span>S</a><span>DESIGNED & BUILT WITH INTENT</span><span>© {new Date().getFullYear()} HARSENTH SENTHIL</span></footer>
+      <footer className="footer content-width"><a className="wordmark" href="#top">HARSENTH<span>.</span>DEV</a><span>DESIGNED & BUILT WITH INTENT</span><span>© {new Date().getFullYear()} HARSENTH SENTHIL</span></footer>
     </motion.div>}
   </div>
 }
